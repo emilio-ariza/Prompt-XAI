@@ -1,0 +1,13 @@
+numpy
+matplotlib
+pandas
+Pillow
+torch
+tqdm
+transformers
+sentencepiece
+accelerate
+datasets
+
+rouge-score
+nltk
